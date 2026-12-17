@@ -1,0 +1,6 @@
+model,auc,auc_ci_low,auc_ci_high,accuracy,balanced_accuracy,precision,sensitivity,specificity,f1,TN,FP,FN,TP
+Logistic regression (L2),0.963,0.919,0.995,0.889,0.889,0.872,0.911,0.867,0.891,39,6,4,41
+Logistic regression (L1),0.953,0.902,0.99,0.878,0.878,0.87,0.889,0.867,0.879,39,6,5,40
+SVM (RBF),0.951,0.903,0.987,0.867,0.867,0.837,0.911,0.822,0.872,37,8,4,41
+Random forest,0.977,0.948,0.997,0.911,0.911,0.894,0.933,0.889,0.913,40,5,3,42
+Gradient boosting,0.982,0.957,0.999,0.933,0.933,0.915,0.956,0.911,0.935,41,4,2,43

@@ -1,0 +1,6 @@
+model,auc_mean,auc_std,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,f1_mean,f1_std
+Logistic regression (L2),0.903,0.033,0.821,0.041,0.82,0.045,0.84,0.034
+Logistic regression (L1),0.9,0.03,0.79,0.041,0.796,0.043,0.803,0.042
+Random forest,0.884,0.039,0.804,0.046,0.805,0.049,0.823,0.042
+Gradient boosting,0.881,0.045,0.793,0.056,0.79,0.059,0.817,0.048
+SVM (RBF),0.879,0.038,0.813,0.051,0.811,0.057,0.835,0.043
